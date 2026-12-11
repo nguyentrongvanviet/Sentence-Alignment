@@ -1,0 +1,4 @@
+certifi==2026.11.20
+fuzzywuzzy==0.18.0
+json5==0.12.1
+numpy==2.3.5

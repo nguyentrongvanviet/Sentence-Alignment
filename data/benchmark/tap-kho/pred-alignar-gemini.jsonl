@@ -1,0 +1,20 @@
+{"passage_id": "P01", "han_ids": ["H001"], "vi_ids": ["V001", "V002"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P01", "han_ids": ["H002"], "vi_ids": ["V003"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P01", "han_ids": ["H003"], "vi_ids": ["V004"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P02", "han_ids": ["H004"], "vi_ids": ["V005"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P02", "han_ids": ["H005"], "vi_ids": ["V006", "V007"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P02", "han_ids": ["H006"], "vi_ids": ["V008"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P03", "han_ids": ["H007"], "vi_ids": ["V009", "V010"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P03", "han_ids": ["H008"], "vi_ids": ["V011"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P03", "han_ids": ["H009"], "vi_ids": ["V012"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P03", "han_ids": ["H010"], "vi_ids": ["V013"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P04", "han_ids": ["H011"], "vi_ids": ["V014"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P04", "han_ids": ["H012", "H013"], "vi_ids": ["V015"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P05", "han_ids": ["H014"], "vi_ids": ["V016", "V017", "V018"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P05", "han_ids": ["H015", "H016"], "vi_ids": ["V019"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P06", "han_ids": ["H017"], "vi_ids": ["V020", "V021"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P06", "han_ids": ["H018"], "vi_ids": ["V022", "V023", "V024", "V025"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P07", "han_ids": ["H019"], "vi_ids": ["V026", "V027", "V028"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P07", "han_ids": ["H020"], "vi_ids": ["V028"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P07", "han_ids": ["H021"], "vi_ids": ["V029"], "model": "gemini-3.5-flash-lite"}
+{"passage_id": "P07", "han_ids": ["H022"], "vi_ids": ["V030"], "model": "gemini-3.5-flash-lite"}

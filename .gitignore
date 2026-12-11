@@ -1,0 +1,26 @@
+# API keys and local environment settings
+.env
+.env.*
+!.env.example
+.envrc
+*.key
+*.pem
+api-key.txt
+api_key.txt
+credentials.json
+kaggle.json
+secrets/
+
+# Python and macOS
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Downloaded source data and local reference copies
+/data/raw/
+/data/dvsktt/
+/data/translation-vi/*
+!/data/translation-vi/README.md

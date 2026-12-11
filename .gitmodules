@@ -1,0 +1,3 @@
+[submodule "model/AlignAR"]
+	path = model/AlignAR
+	url = https://github.com/BaorongHuang-AI/AlignAR.git
